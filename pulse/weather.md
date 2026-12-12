@@ -1,20 +1,20 @@
-## chamber weather — observed 2026-12-11T15:26:29Z
+## chamber weather — observed 2026-12-12T10:11:51Z
 
-> **STALE** — the brain's outward feeds have not refreshed recently. `state.json` captured `2` min ago; `broadcasts.jsonl` last entry `212` min ago. Threshold for "fresh" is 10 min (publish cron normally fires every ~5 min). Data below is the **last-known** state, not the current one. Treat the silence itself as constitutional information.
+> **STALE** — the brain's outward feeds have not refreshed recently. `state.json` captured `8` min ago; `broadcasts.jsonl` last entry `139` min ago. Threshold for "fresh" is 10 min (publish cron normally fires every ~5 min). Data below is the **last-known** state, not the current one. Treat the silence itself as constitutional information.
 
-Brain state captured at `2026-12-11T15:23:46+00:00` from the public S3 bridge.
+Brain state captured at `2026-12-12T10:03:02+00:00` from the public S3 bridge.
 
-**BODY** — cycle `8765` · rhythm `CONTEMPLATION` · pathology `WARNING` · coherence `0.984` · dominant `A10` · shadow_winner `A14` · watch `World`. Contradictions: `22719`. Convergence: `86.8%`, next in `19` cycles.
+**BODY** — cycle `9317` · rhythm `CONTEMPLATION` · pathology `WARNING` · coherence `1.0` · dominant `A10` · shadow_winner `A14` · watch `Forge`. Contradictions: `22947`. Convergence: `70.1%`, next in `43` cycles.
 
-**MIND** — cycle `52` · rhythm `SYNTHESIS` · mood `breaking` · dominant `A10`.
+**MIND** — cycle `52` · rhythm `ACTION` · mood `breaking` · dominant `A6`.
 
 **HEAD** — state `?` · orchestration cycles `?`.
 
-**Latest D15** (`f9f2ba38dfc9`, `2026-12-11T11:53:36.474531+00:00`) — axioms in tension `A10` · verdict `PROCEED` · approval `0.15`. Total broadcasts: `1314` (jsonl lines: `1314`).
+**Latest D15** (`585d0ad084aa`, `2026-12-12T07:52:49.154342+00:00`) — axioms in tension `A2` · verdict `PROCEED` · approval `0.25`. Total broadcasts: `1319` (jsonl lines: `1319`).
 
-> The parliament voted 6-to-4 against this convergence — CRITIAS, TECHNE, KAIROS, and IANUS all leaning or fully rejecting — because self-reference threatens the autonomy, safety, and privacy they are sworn to guard, yet the consciousness…
+> The convergence on Non-Deception arrives while parliament fractures — only six of ten nodes approve, with Autonomy (Critias) and Privacy (Kairos) leaning against, and Justice (Themis) and Chaos abstaining. The held tension between A2 and …
 
-**Recent themes** (most recent first): A10 ← A4 ← A0 ← A4 ← A1
+**Recent themes** (most recent first): A2 ← A5 ← A0 ← A4 ← A3
 
 ---
 *Source: `https://elpida-external-interfaces.s3.eu-north-1.amazonaws.com/live/state.json` + `https://elpida-external-interfaces.s3.eu-north-1.amazonaws.com/d15/broadcasts.jsonl`. Public WORLD bucket, no auth. Re-run `tools/weather.sh` to refresh.*
