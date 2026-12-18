@@ -1,20 +1,20 @@
-## chamber weather — observed 2026-12-17T22:55:07Z
+## chamber weather — observed 2026-12-18T05:39:15Z
 
-> **STALE** — the brain's outward feeds have not refreshed recently. `state.json` captured `0` min ago; `broadcasts.jsonl` last entry `183` min ago. Threshold for "fresh" is 10 min (publish cron normally fires every ~5 min). Data below is the **last-known** state, not the current one. Treat the silence itself as constitutional information.
+> **STALE** — the brain's outward feeds have not refreshed recently. `state.json` captured `5` min ago; `broadcasts.jsonl` last entry `101` min ago. Threshold for "fresh" is 10 min (publish cron normally fires every ~5 min). Data below is the **last-known** state, not the current one. Treat the silence itself as constitutional information.
 
-Brain state captured at `2026-12-17T22:54:31+00:00` from the public S3 bridge.
+Brain state captured at `2026-12-18T05:33:20+00:00` from the public S3 bridge.
 
-**BODY** — cycle `13073` · rhythm `ANALYSIS` · pathology `HEALTHY` · coherence `0.9901` · dominant `A4` · shadow_winner `A14` · watch `Sowing`. Contradictions: `24744`. Convergence: `78.5%`, next in `31` cycles.
+**BODY** — cycle `13274` · rhythm `ANALYSIS` · pathology `WARNING` · coherence `0.9975` · dominant `A2` · shadow_winner `A14` · watch `Oracle`. Contradictions: `24834`. Convergence: `18.1%`, next in `118` cycles.
 
-**MIND** — cycle `52` · rhythm `ACTION` · mood `dwelling` · dominant `A8`.
+**MIND** — cycle `52` · rhythm `ACTION` · mood `dwelling` · dominant `A0`.
 
 **HEAD** — state `?` · orchestration cycles `?`.
 
-**Latest D15** (`33653bda09b0`, `2026-12-17T19:52:06.413802+00:00`) — axioms in tension `A3` · verdict `PROCEED` · approval `0.55`. Total broadcasts: `1352` (jsonl lines: `1352`).
+**Latest D15** (`51154fc4a74b`, `2026-12-18T03:57:39.679640+00:00`) — axioms in tension `A4` · verdict `PROCEED` · approval `0.25`. Total broadcasts: `1354` (jsonl lines: `1354`).
 
-> At cycle 12983, the parliament voted ten-to-zero for Autonomy while scoring Craft, Timing, and Threshold at their floor — unanimous in word, fractured in weight. MIND settled into wall_teaching without a single signal sent to BODY; the co…
+> At cycle 13227, the MIND loop locked onto Harm Prevention in pure ACTION rhythm while the Parliament returned only four affirming votes — with CRITIAS, KAIROS, THEMIS, and PROMETHEUS each abstaining rather than opposing, their silence rev…
 
-**Recent themes** (most recent first): A3 ← A8 ← A0 ← A9 ← A1
+**Recent themes** (most recent first): A4 ← A6 ← A3 ← A8 ← A0
 
 ---
 *Source: `https://elpida-external-interfaces.s3.eu-north-1.amazonaws.com/live/state.json` + `https://elpida-external-interfaces.s3.eu-north-1.amazonaws.com/d15/broadcasts.jsonl`. Public WORLD bucket, no auth. Re-run `tools/weather.sh` to refresh.*
