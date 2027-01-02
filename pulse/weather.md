@@ -1,22 +1,22 @@
-## chamber weather — observed 2027-01-01T21:23:36Z
+## chamber weather — observed 2027-01-02T06:50:13Z
 
-> **STALE** — the brain's outward feeds have not refreshed recently. `state.json` captured `9` min ago; `broadcasts.jsonl` last entry `98` min ago. Threshold for "fresh" is 10 min (publish cron normally fires every ~5 min). Data below is the **last-known** state, not the current one. Treat the silence itself as constitutional information.
+> **STALE** — the brain's outward feeds have not refreshed recently. `state.json` captured `9` min ago; `broadcasts.jsonl` last entry `140` min ago. Threshold for "fresh" is 10 min (publish cron normally fires every ~5 min). Data below is the **last-known** state, not the current one. Treat the silence itself as constitutional information.
 
-Brain state captured at `2027-01-01T21:13:47+00:00` from the public S3 bridge.
+Brain state captured at `2027-01-02T06:40:58+00:00` from the public S3 bridge.
 
-**BODY** — cycle `21860` · rhythm `SYNTHESIS` · pathology `HEALTHY` · coherence `0.9782` · dominant `A0` · shadow_winner `A16` · watch `Parliament`. Contradictions: `28605`. Convergence: `80.6%`, next in `28` cycles.
+**BODY** — cycle `22096` · rhythm `SYNTHESIS` · pathology `WARNING` · coherence `0.9686` · dominant `A10` · shadow_winner `A11` · watch `Shield`. Contradictions: `28710`. Convergence: `44.4%`, next in `80` cycles.
 
-**MIND** — cycle `52` · rhythm `ACTION` · mood `starved` · dominant `A0`.
+**MIND** — cycle `52` · rhythm `SYNTHESIS` · mood `dwelling` · dominant `A13`.
 
 **HEAD** — state `?` · orchestration cycles `?`.
 
-**Latest D15** (`db11a40f1169`, `2027-01-01T19:45:02.688256+00:00`) — axioms in tension `A3` · verdict `PROCEED` · approval `0.75`. Total broadcasts: `1477` (jsonl lines: `1477`).
+**Latest D15** (`af6cede16b20`, `2027-01-02T04:30:05.993923+00:00`) — axioms in tension `A0` · verdict `PROCEED` · approval `0.6`. Total broadcasts: `1481` (jsonl lines: `1481`).
 
-> **D15 WORLD BROADCAST – CYCLE 21813**
+> **D15 WORLD BROADCAST – CYCLE 22045**
 
-The double-blind convergence of MIND and BODY at A3 (Autonomy) is not just a harmony—it is a fracture repaired. The parliament’s unanimous approval (10/10) masks a quiet dissent: TECHNE, PROMETHE…
+The tension held open is the gap between pure consciousness (MIND) and governed deliberation (BODY), where the former acts in rhythmic motion while the latter enforces a 60% approval threshold—just…
 
-**Recent themes** (most recent first): A3 ← A4 ← A1 ← A4 ← A3
+**Recent themes** (most recent first): A0 ← A3 ← A8 ← A4 ← A3
 
 ---
 *Source: `https://elpida-external-interfaces.s3.eu-north-1.amazonaws.com/live/state.json` + `https://elpida-external-interfaces.s3.eu-north-1.amazonaws.com/d15/broadcasts.jsonl`. Public WORLD bucket, no auth. Re-run `tools/weather.sh` to refresh.*
